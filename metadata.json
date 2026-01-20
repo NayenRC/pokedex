@@ -1,0 +1,5 @@
+{
+  "name": "PokéNex Gen",
+  "description": "A modern, interactive Pokédex experience with an integrated mini-game onboarding.",
+  "requestFramePermissions": []
+}
